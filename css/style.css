@@ -458,6 +458,7 @@ footer div {
 .card:hover {
     color: var(--color-bg);
     background-color: var(--color-accent);
+    scale: 110%;
 }
 
 .card .etiqueta {
