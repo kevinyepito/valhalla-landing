@@ -441,6 +441,54 @@ footer div {
 
 
 /*pricing-----------------------------------------------------------------------*/
+.card {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    transition: all 0.5s ease;
+}
+
+.card:hover {
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+}
+
+.card .etiqueta {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
+
+.card:hover .etiqueta {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+    transition: all 0.5s ease;
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--color-accent);
+    transition: all 0.5s ease;
+
+}
+
+.card:hover a {
+    color: var(--color-bg);
+    animation: latido 1.5s ease infinite;
+}
+
+@keyframes latido {
+
+    0%,
+    100% {
+        transform: scale(1);
+
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+
+}
+
 
 /*el famosisimo responsive-----------------------------------------------------*/
 @media (max-width: 767.98px) {
