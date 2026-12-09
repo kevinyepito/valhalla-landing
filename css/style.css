@@ -1,0 +1,175 @@
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121;
+    --color-error: #FF6B6B;
+
+    --radio-pill: 999px;
+    --radio-card: 20px;
+    --fuente-principal: "Inter", sans-serif;
+}
+
+* {
+    font-family: var(--fuente-principal);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 100%;
+}
+
+button,
+input,
+label {
+    border-radius: var(--radio-pill);
+}
+
+body {
+    background-color: radial-gradient(circle at top left,
+            var(--color-accent) 0%,
+            transparent 35%),
+        var(--color-background);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--color-text);
+}
+
+h1 {
+    font-weight: bold;
+}
+
+p {
+    color: var(--color-muted);
+}
+
+
+.email-form {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 420px;
+    padding: 4px;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radio-pill);
+    background-color: transparent;
+}
+
+.email-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text);
+    font-size: 14px;
+}
+
+.email-form input::placeholder {
+    color: var(--color-muted);
+}
+
+.email-form button {
+    flex-shrink: 0;
+    padding: 10px 24px;
+    border: none;
+    border-radius: var(--radio-pill);
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn-class {
+    background-color: var(--color-accent);
+    padding: 10px 24px;
+    color: var(--color-bg);
+    font-weight: bold;
+}
+
+.etiqueta {
+    background-color: var(--color-surface);
+    color: var(--color-accent);
+    padding: 10px 24px;
+}
+
+/*header-----------------------------------*/
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-bg);
+    align-items: center;
+
+
+}
+
+header h2 {
+    background: linear-gradient(to right, var(--color-text), var(--color-accent));
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+header nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+header nav ul li a:hover {
+    color: var(--color-accent);
+}
+
+.menu-btn {
+    color: var(--color-accent);
+    display: none;
+}
+
+
+/*main------------------------------------*/
+main {
+    background-color: var(--color-bg);
+    padding-bottom: 5rem;
+    padding-top: 5rem;
+    padding-left: 10%;
+    padding-right: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 10rem;
+}
+
+
+
+/*home section------------------------------------------------*/
+main #home {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/*about section-----------------------------------------------*/
+main #about {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(2, 1fr);
+}

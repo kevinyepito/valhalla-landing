@@ -11,11 +11,164 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
-    
+
+    <header>
+        <h2>Software</h2>
+
+        <input type="checkbox" id="menu-toggle" class="d-none">
+        <label for="menu-toggle" class="menu-btn">
+            <span class="hamburger-icon">☰</span> Menú
+        </label>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Smarter Solutions To Grow Your Business Online</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, nam ea. Quo, iusto sit iure magni
+                nisi tempora, id amet neque, quisquam omnis quos exercitationem obcaecati. Quia ex beatae ad?</p>
+
+            <form class="email-form" action="">
+                <input type="email" name="" id="home-input" placeholder="example@gmail.com">
+                <button class="btn-class">Signup</button>
+            </form>
+        </section>
+
+        <section id="about">
+            <div>
+                <label class="etiqueta">About Us</label>
+                <h2>The Best Place To Audit Your Software</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste rem ratione optio modi doloremque
+                    laborum explicabo amet eaque dolorem tenetur, iusto pariatur delectus quis facere cupiditate vitae
+                    possimus reiciendis qui!</p>
+
+                <button class="btn-class">Learn more ---></button>
+            </div>
+            <img src="./assets/images/Screenshot 2026-12-09 at 14-48-05 Prueba Técnica Frontend · Coder Junior - Prueba Tecnica-1.pdf.png"
+                alt="">
+        </section>
+
+        <section id="service">
+            <div>
+                <label class="etiqueta">How It Works</label>
+                <h2>We Support Our Partner All Over The World</h2>
+                <p>tartups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                    mientras crecen.</p>
+            </div>
+
+            <div class="services">
+                <div class="service">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5m.75-9 3-3 2.148 2.148A12.061 12.061 0 0 1 16.5 7.605" />
+                    </svg>
+                    <div>
+                        <h3>Publishing</h3>
+                        <p>Planea, revisa y publica cada versión con controles de calidad
+                            automáticos</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z" />
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z" />
+                    </svg>
+
+                    <div>
+                        <h3>Analytics</h3>
+                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender."</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m6.75 7.5 3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0 0 21 18V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v12a2.25 2.25 0 0 0 2.25 2.25Z" />
+                    </svg>
+
+                    <div>
+                        <h3>Engagement</h3>
+                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <section id="faq">
+            <div>
+                <div class="preguntas-container">
+                    <div class="pregunta">
+                        <p class="pregunta-text">¿Cómo me registro en el servicio?</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+                    <div class="pregunta">
+                        <p class="pregunta-text">¿Cómo me registro en el servicio?</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+
+                    <div class="pregunta">
+                        <p class="pregunta-text">¿Cómo me registro en el servicio?</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                    </div>
+                </div>
+
+
+                <div>
+                    <h2>¿Cómo Podemos Ayudarte?</h2>
+                    <p>Suscríbete a nuestro boletín y recibe novedades
+                        sobre seguridad y buenas prácticas</p>
+                    <form action="" class="email-form">
+                        <input type="email" placeholder="example@gmail.com">
+                        <button class="btn-class">Signup</button>
+                    </form>
+                </div>
+
+        </section>
+
+        <section id="testimonials">
+            <label for="" class="etiqueta">Testimonials</label>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 website.com - All Rights Reserved</p>
+
+        <div>
+            <p>Terms of use</p>
+            <p>Privacy olicy</p>
+
+        </div>
+    </footer>
 
 </body>
 
