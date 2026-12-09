@@ -32,7 +32,7 @@
 
 ## Plus realizados
 
-* **Plus A (Framework CSS):** `[Sí / No]` — Si elegiste **Bootstrap**, indícalo aquí y explica que lo usaste para la estructura de rejilla/tarjetas en la sección de planes manteniendo los estilos personalizados encapsulados para no alterar el resto de la página (o explica qué otro framework elegiste y por qué).
+* **Plus A (Framework CSS):** `[Sí / No]` — Si, para las tarjetas en precios para manejar bien la girlla con container, row y col, y también traje un elemento por defecto de bootstrap, una card a la cual solo tuve que ajustar su contenido y estilos
 * **Plus B (IA / Prompting básico):** **Sí** — Documentado en `PROMPTS.md`, incluyendo objetivos, prompts exactos, técnicas aplicadas, resúmenes de respuestas, ajustes realizados y una reflexión sobre errores detectados al probar el código.
 
 ---
