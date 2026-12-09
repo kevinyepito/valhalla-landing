@@ -1,0 +1,31 @@
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121;
+    --color-error: #FF6B6B;
+
+    --radio-pill: 999px;
+    --radio-card: 20px;
+    --fuente-principal: "Inter", sans-serif;
+}
+
+* {
+    font-family: var(--fuente-principal);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 100%;
+}
+
+button,
+input,
+label {
+    border-radius: var(--radio-pill);
+}
